@@ -22,7 +22,7 @@ export default defineConfig({
   },
   integrations: [
     starlight({
-      title: "My Grand Amazing Site", // fix-me
+      title: "Welcome to My World!", // fix-me
       tableOfContents: {
         minHeadingLevel: 2, // h1 not included since it conflicts with frontmatter title
         maxHeadingLevel: 6, // include up to h6 in table of contents
@@ -33,9 +33,7 @@ export default defineConfig({
           dirnameDeterminesLabels: false,
           directories: [
             "reference",
-            "csci-323-algorithms",
-            "csci-340-operating-systems",
-            "csci-328-algorithms-for-big-data",
+            "math-241-stuff"
           ],
         }),
       ],
