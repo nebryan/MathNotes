@@ -8,9 +8,12 @@ Suppose that an ordinary deck of 52 cards is shuffled and the cards are then tur
 1. ace of spades?
 2. two of clubs?
 
+<details>
+<summary>Instructor Solution</summary>
 $$
 \begin{align*}
 C &= 1+x \\
 D &= a
 \end{align*}
 $$
+</details>
