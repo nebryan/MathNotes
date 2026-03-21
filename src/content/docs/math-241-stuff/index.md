@@ -10,10 +10,10 @@ Suppose that an ordinary deck of 52 cards is shuffled and the cards are then tur
 
 <details onclick="MathJax.typesetPromise()">
 <summary>Instructor Solution</summary>
-$$
+\[
 \begin{aligned}
 C &= 1+x \\
 D &= a
 \end{aligned}
-$$
+\]
 </details>
