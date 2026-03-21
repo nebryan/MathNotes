@@ -3,7 +3,14 @@ title: "Math 241 Stuff"
 description: A comprehensive reference page showcasing various Markdown elements and structures
 ---
 
-Suppose that an ordinary deck of 52 cards is shuffled and the cards are then turned over one at a time until the first ace appears. Given that the first ace is the 20th card to appear, what is the conditional probability that the following is the.#@$%@^
+Suppose that an ordinary deck of 52 cards is shuffled and the cards are then turned over one at a time until the first ace appears. Given that the first ace is the 20th card to appear, what is the conditional probability that the following is the.
 
 1. ace of spades?
 2. two of clubs?
+
+$$
+\begin{align*}
+C &= 1+x \\
+D &= a
+\end{align*}
+$$
