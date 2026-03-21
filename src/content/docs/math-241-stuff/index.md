@@ -12,17 +12,22 @@ $$ x^2 + 1 $$
 
 <details id="solution">
 <summary>Instructor Solution</summary>
+
+<div class="math">
 $$
 \begin{aligned}
 C &= 1+x \\
 D &= a
 \end{aligned}
 $$
+</div>
+
 </details>
+
 <script>
-document.getElementById("solution").addEventListener("toggle", () => {
-  if (document.getElementById("solution").open) {
-    MathJax.typeset([this]);
-  }
+document.querySelectorAll("details").forEach(d => {
+  d.addEventListener("toggle", () => {
+    if (d.open) MathJax.typesetPromise([d]);
+  });
 });
 </script>
