@@ -8,7 +8,7 @@ Suppose that an ordinary deck of 52 cards is shuffled and the cards are then tur
 1. ace of spades?
 2. two of clubs?
 
-<details onclick="MathJax.typesetPromise()">
+<details id="solution">
 <summary>Instructor Solution</summary>
 \[
 \begin{aligned}
@@ -17,3 +17,10 @@ D &= a
 \end{aligned}
 \]
 </details>
+<script>
+document.getElementById("solution").addEventListener("toggle", () => {
+  if (document.getElementById("solution").open) {
+    MathJax.typeset();
+  }
+});
+</script>
