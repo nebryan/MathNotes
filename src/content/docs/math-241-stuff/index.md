@@ -8,12 +8,12 @@ Suppose that an ordinary deck of 52 cards is shuffled and the cards are then tur
 1. ace of spades?
 2. two of clubs?
 
-<details>
+<details onclick="MathJax.typesetPromise()">
 <summary>Instructor Solution</summary>
 $$
-\begin{align*}
+\begin{aligned}
 C &= 1+x \\
 D &= a
-\end{align*}
+\end{aligned}
 $$
 </details>
